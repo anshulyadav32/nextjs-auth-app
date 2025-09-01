@@ -1,0 +1,19 @@
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 32px;
+  text-align: center;
+}
+.brand {
+  color: #0070f3;
+}
+.desc {
+  margin-bottom: 24px;
+}
+.navList {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

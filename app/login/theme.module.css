@@ -1,0 +1,39 @@
+.themeToggle {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: #f5f5f5;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s;
+}
+.themeToggle:hover {
+  background: #e0e0e0;
+}
+.backBtn {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.backBtn:hover {
+  background: #f5f5f5;
+}
+.dark {
+  background: #181818 !important;
+  color: #fff !important;
+}
